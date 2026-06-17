@@ -1,0 +1,6 @@
+{
+  "name": "Headshot Master 3D",
+  "description": "横から歩いてくる敵の頭部を狙い撃ち、ヘッドショットで倒す爽快3Dアクション・シューティング！スコープを駆使して一撃必殺の腕前を披露せよ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
